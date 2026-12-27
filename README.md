@@ -2,9 +2,7 @@
 
 # Black Ops III Super Terrain Toolset
 
-**Sculpt, paint and populate landscapes inside Radiant.**
-
-A plugin for the Call of Duty: Black Ops III Mod Tools, by JustinFilly
+**A plugin for the Call of Duty: Black Ops III Mod Tools, by JustinFilly**
 
 [**Download**](../../releases/latest) · [Features](#features) · [Install](#install) · [Guides](#guides)
 
